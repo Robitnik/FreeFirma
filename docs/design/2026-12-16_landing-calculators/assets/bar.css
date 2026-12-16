@@ -1,0 +1,9 @@
+/* Службова смужка мокапу: перемикач станів, мови й ширини. У продукт не переходить. */
+.mk-bar{position:sticky;top:0;z-index:99;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:6px 12px;background:#222;color:#eee;font:12px/1.4 system-ui,sans-serif}
+.mk-bar b{font-weight:600}
+.mk-bar button,.mk-bar a{font:inherit;color:#eee;background:#3a3a3a;border:1px solid #555;border-radius:3px;padding:2px 8px;cursor:pointer;text-decoration:none}
+.mk-bar button[aria-pressed=true]{background:#eee;color:#222}
+.mk-bar .sp{flex:1}
+body[data-lang=pl] [lang=uk],body[data-lang=uk] [lang=pl]{display:none!important}
+body.mobile #page{max-width:375px;margin:0 auto;border-left:1px solid #999;border-right:1px solid #999;box-shadow:0 0 0 100vmax #d8d8d8;clip-path:inset(0 -100vmax)}
+[hidden]{display:none!important}

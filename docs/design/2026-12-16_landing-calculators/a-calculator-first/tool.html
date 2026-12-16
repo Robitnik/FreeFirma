@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ryczałt, skala czy liniowy 2027 — kalkulator na rękę | FreeFirma</title>
+<link rel="stylesheet" href="../assets/bar.css">
+<link rel="stylesheet" href="a.css">
+</head>
+<body data-variant="A · kalkulator" data-states="wynik:Wynik,pusty:Pusty,blad:Błąd walidacji">
+<div id="page">
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Free<span>Firma</span></a>
+  <nav class="main" aria-label="Główna">
+    <a href="#"><span lang="pl">Kalkulatory</span><span lang="uk">Калькулятори</span></a>
+    <a href="#"><span lang="pl">Poradniki</span><span lang="uk">Посібники</span></a>
+    <a href="#">KSeF</a>
+  </nav>
+  <span class="langs">PL · UK · RU · EN</span>
+</div></header>
+
+<main class="wrap">
+  <h1><span lang="pl">Ryczałt, skala czy liniowy w 2027 — ile zostaje na rękę</span><span lang="uk">Ryczałt, скала чи лінійний у 2027 — скільки залишається на руки</span></h1>
+  <p class="lead"><span lang="pl">Wpisz miesięczny przychód i koszty. Zobaczysz podatek, ZUS i składkę zdrowotną w każdej formie opodatkowania — z wyjaśnieniem, skąd każda kwota.</span><span lang="uk">Введіть місячний дохід і витрати. Побачите податок, ZUS і składka zdrowotna в кожній формі оподаткування — з поясненням, звідки кожна сума.</span></p>
+
+  <div class="calc">
+    <form class="panel" onsubmit="return false" aria-labelledby="f-h">
+      <h2 id="f-h"><span lang="pl">Twoje dane</span><span lang="uk">Ваші дані</span></h2>
+      <label for="przychod"><span lang="pl">Przychód miesięczny, zł</span><span lang="uk">Місячний дохід, zł</span></label>
+      <input id="przychod" inputmode="decimal" value="10 000" data-show="wynik blad pusty">
+      <p class="err" data-show="blad"><span lang="pl">Wpisz kwotę liczbą, np. 10000 lub 10 000,50.</span><span lang="uk">Введіть суму числом, напр. 10000 або 10 000,50.</span></p>
+      <label for="koszty"><span lang="pl">Koszty miesięczne, zł</span><span lang="uk">Місячні витрати, zł</span></label>
+      <input id="koszty" inputmode="decimal" value="1 500">
+      <p class="hint"><span lang="pl">Przy ryczałcie nie pomniejszają podatku, ale liczymy je do „na rękę”.</span><span lang="uk">При ryczałt не зменшують податок, але враховуємо в «на руки».</span></p>
+      <label for="stawka"><span lang="pl">Stawka ryczałtu</span><span lang="uk">Ставка ryczałt</span></label>
+      <select id="stawka"><option>12% — usługi IT (PKWiU 62)</option><option>8,5% — inne usługi</option><option>3% — handel</option></select>
+      <p class="hint"><a href="#"><span lang="pl">Nie wiesz, którą wybrać? Znajdź stawkę po zawodzie</span><span lang="uk">Не знаєте яку обрати? Знайдіть ставку за професією</span></a></p>
+      <label for="zus"><span lang="pl">Rodzaj ZUS</span><span lang="uk">Тип ZUS</span></label>
+      <select id="zus"><option>Preferencyjny (24 mies.)</option><option>Ulga na start</option><option>Mały ZUS Plus</option><option>Pełny</option></select>
+      <button class="go" type="submit"><span lang="pl">Przelicz</span><span lang="uk">Розрахувати</span></button>
+    </form>
+
+    <div>
+      <div class="panel empty" data-show="pusty"><span lang="pl">Wpisz przychód, a pokażemy porównanie trzech form.</span><span lang="uk">Введіть дохід — покажемо порівняння трьох форм.</span></div>
+      <div data-show="wynik blad">
+        <p class="warnbox" data-show="blad"><span lang="pl">Poprawij pole „Przychód”, żeby zobaczyć wynik. Poniżej — ostatni poprawny przykład.</span><span lang="uk">Виправте поле «Дохід», щоб побачити результат. Нижче — останній коректний приклад.</span></p>
+        <p class="verdict"><b><span lang="pl">Przy tych danych najwięcej zostaje na skali podatkowej.</span><span lang="uk">За цих даних найбільше залишається на скалі.</span></b>
+          <span lang="pl">Różnica względem ryczałtu: ok. 535 zł miesięcznie.</span><span lang="uk">Різниця з ryczałt: бл. 535 zł на місяць.</span></p>
+        <div class="panel">
+          <table>
+            <thead><tr><th></th><th>Ryczałt 12%</th><th class="best">Skala 12%/32%</th><th>Liniowy 19%</th></tr></thead>
+            <tbody>
+              <tr><td><span lang="pl">Przychód</span><span lang="uk">Дохід</span></td><td>10 000,00</td><td class="best">10 000,00</td><td>10 000,00</td></tr>
+              <tr><td><span lang="pl">Koszty</span><span lang="uk">Витрати</span></td><td>1 500,00</td><td class="best">1 500,00</td><td>1 500,00</td></tr>
+              <tr><td>ZUS (społeczne)</td><td>433,47</td><td class="best">433,47</td><td>433,47</td></tr>
+              <tr><td>Składka zdrowotna</td><td>830,58</td><td class="best">725,99</td><td>445,50</td></tr>
+              <tr><td><span lang="pl">Podatek dochodowy</span><span lang="uk">Податок</span></td><td>1 098,00</td><td class="best">668,00</td><td>1 533,00</td></tr>
+              <tr class="total"><td><span lang="pl">Zostaje na rękę</span><span lang="uk">Залишається на руки</span></td><td>6 137,95</td><td class="best">6 672,54</td><td>6 088,03</td></tr>
+            </tbody>
+          </table>
+          <p class="note"><span lang="pl">Kwoty w tym mockupie są poglądowe, nie wynik kalkulatora. Składka zdrowotna na ryczałcie liczona wg stawek 2026 — ZUS opublikuje kwoty na 2027 w styczniu. Informacja, nie porada podatkowa. Stan przepisów: 16.12.2026.</span><span lang="uk">Суми в цьому мокапі орієнтовні, не результат калькулятора. Zdrowotna на ryczałt — за ставками 2026; ZUS опублікує суми на 2027 у січні. Інформація, не податкова консультація. Станом на 16.12.2026.</span></p>
+        </div>
+        <details class="panel" style="margin-top:1rem"><summary><span lang="pl">Skąd ta kwota? Pokaż obliczenia</span><span lang="uk">Звідки ця сума? Показати розрахунок</span></summary>
+          <p>Ryczałt: (10 000 − 433,47 − 50% × 830,58) × 12% = 1 098 zł. <a href="#">art. 12 ustawy o zryczałtowanym podatku</a></p>
+        </details>
+        <p class="note"><a href="#"><span lang="pl">Co dalej: zacznij prowadzić ewidencję przychodów i wystawiaj faktury w KSeF za darmo</span><span lang="uk">Що далі: ведіть облік доходів і виставляйте фактури в KSeF безкоштовно</span></a></p>
+      </div>
+    </div>
+  </div>
+
+  <section class="txt">
+    <h2><span lang="pl">Czym różnią się trzy formy opodatkowania</span><span lang="uk">Чим відрізняються три форми оподаткування</span></h2>
+    <p><span lang="pl">Tutaj idzie tekst SEO: krótko o każdej formie, tabela progów, FAQ (schema.org FAQPage), linki do poradników.</span><span lang="uk">Тут текст для SEO: коротко про кожну форму, таблиця порогів, FAQ (schema.org FAQPage), посилання на посібники.</span></p>
+  </section>
+</main>
+
+<footer><div class="wrap">FreeFirma — <span lang="pl">bezpłatnie i bez reklam. Wesprzyj projekt:</span><span lang="uk">безкоштовно і без реклами. Підтримати проєкт:</span>
+  <div class="donate"><a href="#">BLIK 5 zł</a><a href="#">10 zł</a><a href="#">Monobank</a><a href="#">Buy Me a Coffee</a></div></div></footer>
+</div>
+<script src="../assets/bar.js"></script>
+</body>
+</html>

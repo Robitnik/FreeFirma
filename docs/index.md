@@ -12,6 +12,7 @@
 
 | Дата | Задача | План | Підсумок |
 |---|---|---|---|
+| 2026-12-16 | **План MVP-0 (SEO-сайт з калькуляторами) + мокапи** (чернетка, чекає вибору мокапу й підтвердження) | [new/2026-12-16_mvp-seo-launch.md](new/2026-12-16_mvp-seo-launch.md) | Три фази: MVP-0 сайт без акаунтів до 30.12, MVP-1 облік/фактури/JPK_EWP, MVP-2 KSeF. Мокапи A/B/C — [design/2026-12-16_landing-calculators/](design/2026-12-16_landing-calculators/index.html) |
 | 2026-12-16 | **Процес і документація проєкту** | — (без плану, на прохання) | `CLAUDE.md` (мова, процес план → підтвердження → мокапи → тести → `docs/done`, стек, правила предметної області, git), скіли `django-tests`, `freefirma-ui`, `mockups`, `tax-rules` + `frontend-design`, `web-design-guidelines` з MoonAnime; `docs/research/idea.md`; ресерч ніші — `docs/research/niche-research.md` |
 
 ## Плани
@@ -26,6 +27,7 @@
 | [research/idea.md](research/idea.md) | Вихідний пітч: проблема, функції, монетизація, команда, дедлайн |
 | [research/niche-research.md](research/niche-research.md) | Ресерч: закон 2026–2027 (JPK_EWP, KSeF), податки, конкуренти, що шукають люди, SEO-ключі, MVP |
 | [design/README.md](design/README.md) | Стан дизайну, бриф; згодом — посилання на `DESIGN.md` |
+| [design/2026-12-16_landing-calculators/](design/2026-12-16_landing-calculators/README.md) | Мокапи головної й сторінки-інструмента, 3 напрями (вибір не зроблено) |
 
 ## Відкриті питання (рішення за власником і партнером)
 

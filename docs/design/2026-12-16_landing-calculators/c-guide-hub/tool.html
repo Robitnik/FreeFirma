@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZUS 2027 dla JDG: kwoty i terminy (ulga na start, preferencyjny, pełny) | FreeFirma</title>
+<link rel="stylesheet" href="../assets/bar.css">
+<link rel="stylesheet" href="c.css">
+</head>
+<body data-variant="C · artykuł z kalkulatorem" data-states="wynik:Wynik,blad:Błąd walidacji">
+<div id="page">
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">FreeFirma</a>
+  <nav class="main" aria-label="Główna"><a href="#">Kalkulatory</a><a href="#">Poradniki</a><a href="#">KSeF</a></nav>
+  <span class="langs">PL · UK · RU · EN</span>
+</div></header>
+
+<div class="wrap layout">
+  <aside class="toc" aria-label="Spis treści">
+    <h2><span lang="pl">W tym poradniku</span><span lang="uk">У цьому посібнику</span></h2>
+    <ul><li><a href="#kwoty" aria-current="true"><span lang="pl">Kwoty ZUS 2027</span><span lang="uk">Суми ZUS 2027</span></a></li>
+    <li><a href="#ktory"><span lang="pl">Który ZUS Ci przysługuje</span><span lang="uk">Який ZUS вам належить</span></a></li>
+    <li><a href="#kalk"><span lang="pl">Kalkulator</span><span lang="uk">Калькулятор</span></a></li>
+    <li><a href="#faq">FAQ</a></li></ul>
+    <h2><span lang="pl">Powiązane</span><span lang="uk">Пов'язане</span></h2>
+    <ul><li><a href="#">Składka zdrowotna 2027</a></li><li><a href="#">Ryczałt czy skala czy liniowy</a></li><li><a href="#">JPK_EWP</a></li></ul>
+  </aside>
+
+  <article>
+    <p class="meta"><a href="#"><span lang="pl">Poradniki</span><span lang="uk">Посібники</span></a> › ZUS · <span lang="pl">Zaktualizowano 16.12.2026</span><span lang="uk">Оновлено 16.12.2026</span></p>
+    <h1><span lang="pl">ZUS 2027 dla JDG: kwoty i terminy</span><span lang="uk">ZUS 2027 для JDG: суми й терміни</span></h1>
+    <p class="tldr"><b><span lang="pl">W skrócie:</span><span lang="uk">Коротко:</span></b>
+      <span lang="pl">w 2027 preferencyjny ZUS to 433,47 zł miesięcznie, pełny — 1 904,66 zł (bez dobrowolnej choroby). Płacisz do 20. dnia następnego miesiąca.</span>
+      <span lang="uk">у 2027 preferencyjny ZUS — 433,47 zł на місяць, pełny — 1 904,66 zł (без добровільного chorobowe). Сплата до 20-го числа наступного місяця.</span></p>
+
+    <h2 id="kwoty"><span lang="pl">Kwoty ZUS 2027</span><span lang="uk">Суми ZUS 2027</span></h2>
+    <table>
+      <thead><tr><th><span lang="pl">Rodzaj</span><span lang="uk">Тип</span></th><th><span lang="pl">Bez chorobowego</span><span lang="uk">Без chorobowe</span></th><th><span lang="pl">Z chorobowym</span><span lang="uk">З chorobowe</span></th></tr></thead>
+      <tbody><tr><td>Preferencyjny</td><td>433,47 zł</td><td>469,85 zł</td></tr><tr><td>Pełny</td><td>1 904,66 zł</td><td>2 052,15 zł</td></tr></tbody>
+    </table>
+    <p class="meta"><span lang="pl">Źródło: zus.pl, komunikat o kwotach na 2027 (do potwierdzenia w produkcji).</span><span lang="uk">Джерело: zus.pl, комунікат про суми на 2027 (підтвердити перед публікацією).</span></p>
+
+    <h2 id="ktory"><span lang="pl">Który ZUS Ci przysługuje</span><span lang="uk">Який ZUS вам належить</span></h2>
+    <p><span lang="pl">Tu idzie krótki tekst redakcyjny: ulga na start (6 miesięcy bez składek społecznych), preferencyjny ZUS (24 miesiące), Mały ZUS Plus (do 36 miesięcy w ciągu 60), pełny ZUS. Każde twierdzenie z przypisem do przepisu.</span><span lang="uk">Тут короткий редакційний текст: ulga na start (6 місяців без соціальних внесків), preferencyjny ZUS (24 місяці), Mały ZUS Plus (до 36 місяців із 60), pełny ZUS. Кожне твердження — з посиланням на норму.</span></p>
+
+    <form class="calc" id="kalk" onsubmit="return false" aria-labelledby="ch">
+      <h3 id="ch"><span lang="pl">Sprawdź, jaki ZUS zapłacisz</span><span lang="uk">Перевірте, який ZUS ви сплатите</span></h3>
+      <div class="row">
+        <div><label for="d"><span lang="pl">Data rozpoczęcia działalności</span><span lang="uk">Дата початку діяльності</span></label><input id="d" value="01.03.2026" inputmode="numeric" aria-describedby="e" data-show="wynik blad"></div>
+        <div><label for="o"><span lang="pl">Przychód w poprzednim roku, zł</span><span lang="uk">Дохід за минулий рік, zł</span></label><input id="o" value="90 000" inputmode="decimal"></div>
+        <button type="submit"><span lang="pl">Sprawdź</span><span lang="uk">Перевірити</span></button>
+      </div>
+      <p class="err" id="e" data-show="blad"><span lang="pl">Data musi mieć format dd.mm.rrrr, np. 01.03.2026.</span><span lang="uk">Дата у форматі дд.мм.рррр, напр. 01.03.2026.</span></p>
+      <output data-show="wynik"><span lang="pl">Do 28.02.2028 przysługuje Ci preferencyjny ZUS: <b>433,47 zł</b> miesięcznie.</span><span lang="uk">До 28.02.2028 вам належить preferencyjny ZUS: <b>433,47 zł</b> на місяць.</span><br>
+        <small><span lang="pl">Ulga na start (6 mies.) skończyła się 31.08.2026. Podstawa: art. 18c ustawy o systemie ubezpieczeń społecznych. Informacja, nie porada podatkowa.</span><span lang="uk">Ulga na start (6 міс.) закінчилась 31.08.2026. Підстава: art. 18c ustawy o systemie ubezpieczeń społecznych. Інформація, не консультація.</span></small></output>
+    </form>
+
+    <h2 id="faq">FAQ</h2>
+    <div class="faq"><details><summary><span lang="pl">Do kiedy płacę ZUS?</span><span lang="uk">До якого числа сплачувати ZUS?</span></summary><p><span lang="pl">Do 20. dnia następnego miesiąca.</span><span lang="uk">До 20-го числа наступного місяця.</span></p></details>
+    <details><summary><span lang="pl">Czy mogę zapłacić mniej?</span><span lang="uk">Чи можна платити менше?</span></summary><p>Mały ZUS Plus — <a href="#">warunki</a>.</p></details></div>
+  </article>
+</div>
+<footer><div class="wrap">FreeFirma — <span lang="pl">bezpłatnie i bez reklam.</span><span lang="uk">безкоштовно і без реклами.</span>
+  <div class="donate"><a href="#">BLIK 5 zł</a><a href="#">10 zł</a><a href="#">Monobank</a><a href="#">Buy Me a Coffee</a></div></div></footer>
+</div>
+<script src="../assets/bar.js"></script>
+</body>
+</html>
